@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marklong666888-source.github.io/xiabandaojishi/sitemap.xml
